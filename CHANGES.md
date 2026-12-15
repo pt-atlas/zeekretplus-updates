@@ -1,0 +1,27 @@
+# Zeekret+ changes
+
+## .04 beta 15
+- One licence for the car: a Zeekret Dash licence also licenses Zeekret+, and a Zeekret+ licence licenses
+  Zeekret Dash, for the same period (lifetime included). The Android box shares it through the pair code.
+- Pay for the Auto tab in the app (PromptPay QR, ฿100 = 30 days), for people without Zeekret Dash.
+- Auto tab without a licence: dimmed, the Enhancement switch stays off; it switches itself off when a licence ends.
+- Android Auto 17.3 notice: shows your version and asks you to turn off its auto-update.
+- On the Android box, the box's own learning is kept on the first share.
+
+## .04 beta 14
+- Google Maps' arrival % learns town and highway separately, by real speed.
+- An added stop: the part driven so far is learned; with one stop again, learning starts fresh for the rest.
+- Phone and Android box share what they learned.
+- Box settings on one screen.
+
+## .04 beta 9 – 13
+- Phone calls, favourites, recent calls and dialpad on the Android box.
+- Nearby Charger works with the Android box; the box opens straight to the map.
+- The phone stays out while the Android box runs Android Auto.
+
+## .04 beta 1 – 8
+- Android Auto connects on the first try more often, with a notification when Android Auto needs a tap.
+- Google's arrival % corrects itself toward the real battery used.
+
+## .03
+- Proximity calibration is optional: the key works with fixed levels out of the box.
