@@ -30,15 +30,23 @@ New versions install over the old one; your settings and digital key stay. The a
 - Battery at arrival on the car's screen (with Zeekret Dash) follows Google Maps
 - Next turn and route on the head-up display (with Zeekret Dash)
 - Android "AI box" support: phone and box share what they learned
+- Tap a charger in Zeekret Dash's Nearby Charger on the car and it opens in Google Maps: tap **Link car** on the Auto tab
+  once (or scan the car's code) and pick your car. No "Display over other apps" needed
 
 ## Licence for the Auto tab
 
 - The digital key, controls and everything outside the Auto tab are **free**.
 - The **Android Auto Enhancement** needs a licence: **฿100 for 30 days**, paid in the app by PromptPay
-  (Settings ▸ Licence), or **lifetime** on request.
+  (Settings ▸ Licence), or **lifetime** on request. New phones get a **7-day free trial**.
 - **One licence covers the car:** a Zeekret Dash licence on your car also licenses Zeekret+ (and the other way
   round), for the same period, once both are linked with the car's pair code. The Android box shares it too.
+  A Zeekret+ licence also switches on **Nearby Charger** in Zeekret Dash.
 - Without a licence the Auto tab can be opened, but the Enhancement can't be switched on.
+
+## Samsung phones
+
+Since .04 beta 16 the key is set up with your phone's real model. If your Samsung couldn't select D / R, set the key up
+again in Zeekret+ (sitting in the car), keep Location on, and set Zeekret+ and Android Auto to **Unrestricted** battery.
 
 ## Updates
 
