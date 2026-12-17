@@ -40,12 +40,6 @@ New versions install over the old one; your settings and digital key stay. The a
   round), for the same period, once both are linked with the car's pair code. The Android box shares it too.
 - Without a licence the Auto tab can be opened, but the Enhancement can't be switched on.
 
-## Works best with Android Auto 17.3
-
-The Enhancement works best with **Android Auto 17.3**. Newer Android Auto versions can stop the connection.
-Install 17.3 and **turn off auto-update for Android Auto in the Play Store** (Android Auto ▸ ⋮ ▸ Enable auto update: off).
-The Auto tab shows your Android Auto version and warns when it isn't 17.3.
-
 ## Updates
 
 See **[CHANGES.md](CHANGES.md)**.
