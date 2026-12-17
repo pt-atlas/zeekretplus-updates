@@ -1,5 +1,11 @@
 # Zeekret+ changes
 
+## .04 (release)
+- Chargers tapped in Zeekret Dash open Google Maps whenever the phone is on the car's Bluetooth, with or without Android Auto.
+- Settings ▸ Car Bluetooth (chargers): Link car moved here from the Auto tab; link more than one device, Reset forgets them all.
+- Google's battery-at-arrival correction can move up to ±40 % (was ±25 %).
+- Installs over the betas. Settings are kept.
+
 ## .04 beta 16
 - One price for the Auto tab: ฿100 for 30 days, and a 7-day free trial on new phones.
 - A Zeekret+ licence also switches on Nearby Charger in the car.

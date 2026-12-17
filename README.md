@@ -30,8 +30,9 @@ New versions install over the old one; your settings and digital key stay. The a
 - Battery at arrival on the car's screen (with Zeekret Dash) follows Google Maps
 - Next turn and route on the head-up display (with Zeekret Dash)
 - Android "AI box" support: phone and box share what they learned
-- Tap a charger in Zeekret Dash's Nearby Charger on the car and it opens in Google Maps: tap **Link car** on the Auto tab
-  once (or scan the car's code) and pick your car. No "Display over other apps" needed
+- Tap a charger in Zeekret Dash's Nearby Charger on the car and it opens in Google Maps, with or without Android Auto:
+  link your car once under **Settings ▸ Car Bluetooth (chargers)** (more than one device is fine; Reset forgets them).
+  No "Display over other apps" needed
 
 ## Licence for the Auto tab
 
