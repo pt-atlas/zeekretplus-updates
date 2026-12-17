@@ -1,5 +1,13 @@
 # Zeekret+ changes
 
+## .04 beta 16
+- One price for the Auto tab: ฿100 for 30 days, and a 7-day free trial on new phones.
+- A Zeekret+ licence also switches on Nearby Charger in the car.
+- Samsung phones: steadier Android Auto start (car Wi-Fi with the screen locked; starts only on the car's audio).
+- Digital key set-up sends your phone's real model, for its own Bluetooth calibration (set the key up again).
+- No "Display over other apps" on phones: tap "Link car" on the Auto tab once so a charger tapped in the car opens Google Maps.
+- The Android Auto version notice is gone.
+
 ## .04 beta 15
 - One licence for the car: a Zeekret Dash licence also licenses Zeekret+, and a Zeekret+ licence licenses
   Zeekret Dash, for the same period (lifetime included). The Android box shares it through the pair code.
