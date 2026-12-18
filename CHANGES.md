@@ -1,5 +1,9 @@
 # Zeekret+ changes
 
+## .05 beta 3
+- One turquoise everywhere: switches, "On" chips, licence box, trip efficiency and "OK" text no longer green.
+- Selected tabs, switches, chips and main buttons: deep turquoise with white text, easier to read.
+
 ## .05 beta 2
 - Turquoise like the Zeekret+ logo instead of the bright mint: buttons, tabs, battery ring, lock bar and icons.
 - Calmer teal for "OK / closed" and for charging.
