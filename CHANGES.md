@@ -1,5 +1,9 @@
 # Zeekret+ changes
 
+## .05 beta 2
+- Turquoise like the Zeekret+ logo instead of the bright mint: buttons, tabs, battery ring, lock bar and icons.
+- Calmer teal for "OK / closed" and for charging.
+
 ## .05 beta 1
 - New look for the whole app: dark graphite with mint and violet, new font, softer rounder cards.
 - Five tabs in a floating bar: Car, Drive, Key, Stats, More. Security is now inside the Key tab.
