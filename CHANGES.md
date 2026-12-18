@@ -1,5 +1,12 @@
 # Zeekret+ changes
 
+## .05 beta 1
+- New look for the whole app: dark graphite with mint and violet, new font, softer rounder cards.
+- Five tabs in a floating bar: Car, Drive, Key, Stats, More. Security is now inside the Key tab.
+- Home shows the battery as a ring with the charge limit marked, next to range and consumption.
+- Button text always stays inside the button.
+- Everything else works as in .04. Installs over .04; settings are kept.
+
 ## .04 (release)
 - Chargers tapped in Zeekret Dash open Google Maps whenever the phone is on the car's Bluetooth, with or without Android Auto.
 - Settings ▸ Car Bluetooth (chargers): Link car moved here from the Auto tab; link more than one device, Reset forgets them all.
