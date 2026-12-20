@@ -1,5 +1,13 @@
 # Zeekret+ changes
 
+## .05 beta 4
+- The phone looks for the car non-stop, so the key can connect earlier as you walk up (uses a little more phone battery while away from the car).
+- The app never unlocks the car again when it is locked while you are standing next to it. Step away and come back, and it unlocks as usual.
+- The app is free and its licence renews itself. It needs the internet at least once every 15 days; after that the app and the digital key lock until the phone is online again.
+- The Drive tab has its own licence. Without it, only the Drive tab is greyed out.
+- Google's battery-at-arrival learning also counts routes where the last part was slow.
+- Installs over the earlier version. Settings and the key are kept.
+
 ## .05 beta 3
 - One turquoise everywhere: switches, "On" chips, licence box, trip efficiency and "OK" text no longer green.
 - Selected tabs, switches, chips and main buttons: deep turquoise with white text, easier to read.

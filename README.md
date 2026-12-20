@@ -37,6 +37,8 @@ New versions install over the old one; your settings and digital key stay. The a
 ## Licence for the Auto tab
 
 - The digital key, controls and everything outside the Auto tab are **free**.
+- From .05 beta 4 the free licence renews itself online: the app and the digital key lock after **15 days without
+  internet**, and unlock once the phone has checked in online again.
 - The **Android Auto Enhancement** needs a licence: **฿100 for 30 days**, paid in the app by PromptPay
   (Settings ▸ Licence), or **lifetime** on request. New phones get a **7-day free trial**.
 - **One licence covers the car:** a Zeekret Dash licence on your car also licenses Zeekret+ (and the other way
