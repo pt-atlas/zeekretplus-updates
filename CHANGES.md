@@ -1,5 +1,13 @@
 # Zeekret+ changes
 
+## .05 beta 5
+- Android Auto: when its head unit server was off and comes on, the app now makes a fresh link to the car first, then starts Android Auto. It also notices when the car hangs up while waiting. Not tested in a car yet.
+- Digital key: other people's Zeekrs nearby are recognised and skipped, so the phone spends its time on your own car.
+- Logs: the full car number, key data and account details are no longer written.
+- Google battery at arrival: the map is not read again once the number is known, so the phone stays cooler on long drives.
+- Tapping "Android Auto is off - tap to fix" opens Android Auto's own settings page.
+- Installs over the earlier version. Settings and the key are kept.
+
 ## .05 beta 4
 - The phone looks for the car non-stop, so the key can connect earlier as you walk up (uses a little more phone battery while away from the car).
 - The app never unlocks the car again when it is locked while you are standing next to it. Step away and come back, and it unlocks as usual.
