@@ -1,5 +1,12 @@
 # Zeekret+ changes
 
+## .05 beta 6
+- Digital key: when the phone has heard your car while you walk up and the signal then goes quiet, it now connects straight to the car instead of waiting for a stronger signal. Not tested at a car yet.
+- Digital key: after a lost connection the phone tries again after 1 minute instead of 3.
+- Unlock distance and one unlock per arrival are unchanged.
+- The log shows the signals heard on the way to the car.
+- Installs over the earlier version. Settings and the key are kept.
+
 ## .05 beta 5
 - Android Auto: when its head unit server was off and comes on, the app now makes a fresh link to the car first, then starts Android Auto. It also notices when the car hangs up while waiting. Not tested in a car yet.
 - Digital key: other people's Zeekrs nearby are recognised and skipped, so the phone spends its time on your own car.
