@@ -1,5 +1,12 @@
 # Zeekret+ changes
 
+## .05 beta 7
+- Google Maps battery at arrival, new: on a long trip where the car clearly uses more or less than Google planned, Zeekret+ now corrects the figure Google gets for the rest of the trip (15 % at most). Small differences are left alone. Not proven yet whether Google Maps follows it in the middle of a route; the log will show it.
+- The learning is saved during the drive instead of only at the end, so a big change of route or a lost Android Auto connection no longer throws the drive away.
+- Sharing the learning with an Android box works again for low figures (the box needs its next update too).
+- The digital key is unchanged from beta 6.
+- Installs over the earlier version. Settings and the key are kept.
+
 ## .05 beta 6
 - Digital key: when the phone has heard your car while you walk up and the signal then goes quiet, it now connects straight to the car instead of waiting for a stronger signal. Not tested at a car yet.
 - Digital key: after a lost connection the phone tries again after 1 minute instead of 3.
