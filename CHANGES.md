@@ -1,5 +1,11 @@
 # Zeekret+ changes
 
+## .05 beta 8
+- Android box in the car: the battery % now also reaches Google Maps when the box has no internet of its own. While your phone's Android Auto runs through the box, Zeekret+ on the phone passes the battery %, route and arrival on. Not tested on a drive yet.
+- For this, install this version on the phone and the box, and have the car's pair code saved in Zeekret+ on the phone (Settings, Zeekret Dash). The head unit server is not needed.
+- Without an Android box nothing changes. The digital key is unchanged from beta 7.
+- Installs over the earlier version. Settings and the key are kept.
+
 ## .05 beta 7
 - Google Maps battery at arrival, new: on a long trip where the car clearly uses more or less than Google planned, Zeekret+ now corrects the figure Google gets for the rest of the trip (15 % at most). Small differences are left alone. Not proven yet whether Google Maps follows it in the middle of a route; the log will show it.
 - The learning is saved during the drive instead of only at the end, so a big change of route or a lost Android Auto connection no longer throws the drive away.
